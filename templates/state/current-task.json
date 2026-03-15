@@ -1,0 +1,20 @@
+{
+  "version": 1,
+  "updated_at": "2026-01-01T00:00:00Z",
+  "session_id": "session-001",
+  "active_task": {
+    "id": "task-001",
+    "description": "Agent OS framework setup",
+    "status": "pending",
+    "started_at": "2026-01-01T00:00:00Z",
+    "subtasks": [
+      { "id": "st-001", "description": "Create state files", "status": "pending" },
+      { "id": "st-002", "description": "Build memory framework", "status": "pending" },
+      { "id": "st-003", "description": "Create protocols", "status": "pending" },
+      { "id": "st-004", "description": "Connect to database", "status": "pending" },
+      { "id": "st-005", "description": "Verify infrastructure", "status": "pending" }
+    ]
+  },
+  "blocked_by": [],
+  "context_notes": "Initial framework setup — bootstrap session"
+}

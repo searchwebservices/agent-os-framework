@@ -1,0 +1,22 @@
+{
+  "version": 1,
+  "date": "2026-01-01",
+  "updated_at": "2026-01-01T00:00:00Z",
+  "valid_until": "2026-01-02T00:00:00Z",
+  "source": "bootstrap",
+  "domain": {
+    "name": "{{ORGANIZATION_NAME}}",
+    "status": "active",
+    "location": "{{LOCATION}}"
+  },
+  "team": [
+    { "name": "{{MANAGER_NAME}}", "role": "{{MANAGER_TITLE}}", "status": "active" }
+  ],
+  "initiatives": [],
+  "infrastructure": {
+    "database": "{{DB_PROVIDER}} {{DB_PROJECT_ID}}",
+    "dashboard": "{{DASHBOARD_URL}}",
+    "api": "{{API_DESCRIPTION}}"
+  },
+  "blockers": []
+}
